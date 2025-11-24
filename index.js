@@ -24,7 +24,7 @@ if (process.env.SENTRY_DSN) {
     environment: process.env.NODE_ENV,
   });
   app.use(Sentry.Handlers.requestHandler());
-}
+} 
 
 // --- Middlewares
 if (["dev", "development"].includes(process.env.NODE_ENV)) {

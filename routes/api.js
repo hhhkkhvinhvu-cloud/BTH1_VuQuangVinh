@@ -21,4 +21,4 @@ router.get("/accout/name/:MoTa", getAccoutByName);
 router.post("/accout/addAccout", addAccout);
 router.put("/accout/updateAccout/:TenTK", updateAccout);
 router.delete("/accout/deleteAccout/:TenTK", deleteAccout);
-export default router;
+export default router; 

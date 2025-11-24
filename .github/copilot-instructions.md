@@ -35,7 +35,7 @@ Controllers receive `(req, res)` and directly manipulate the response. See `cont
 - Return `.json()` with status code
 - Return 404 when resource not found, 200 on success
 
-### Middleware Error Handling
+### Middleware Error Handling 
 Global error wrapper in `middlewares/index.js` catches unhandled errors. Avoid throwing errors in controllers—use `res.status().json()` instead. Custom middlewares available:
 - `middlewareErrorWrapper`: Global try-catch wrapper
 - `shouldJSON`: Validates Content-Type header

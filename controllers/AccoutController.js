@@ -2,7 +2,7 @@ import e from 'express';
 import { account} from '../model/accout.js';
   export const getAllAccout = (req, res) => {
   res.status(200).json(account);
-  }
+  } 
   // lấy theo tên tài khoản 
   export const getAccoutById = (req, res) => {
   const TenTK = req.params.TenTK;
